@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>株ニュース自動配信プロジェクト</title>
+  <style>
+    body {
+      font-family: -apple-system, "Segoe UI", "Hiragino Kaku Gothic ProN",
+                   "Yu Gothic", Meiryo, sans-serif;
+      line-height: 1.8;
+      max-width: 680px;
+      margin: 0 auto;
+      padding: 3rem 1.5rem;
+      color: #1a1a2e;
+      background: #fafafa;
+    }
+    h1 { font-size: 1.5rem; border-bottom: 3px solid #ffd84d; padding-bottom: .5rem; }
+    a { color: #1a5fb4; }
+  </style>
+</head>
+<body>
+  <h1>📈 株ニュース自動配信プロジェクト</h1>
+  <p>
+    株式関連の公開ニュースを自動で要約・動画化し、配信する個人プロジェクトです。
+  </p>
+  <p>
+    ▶ <a href="privacy-policy.html">プライバシーポリシー</a>
+  </p>
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>プライバシーポリシー | 株ニュース自動配信</title>
+  <style>
+    :root { color-scheme: light dark; }
+    body {
+      font-family: -apple-system, "Segoe UI", "Hiragino Kaku Gothic ProN",
+                   "Yu Gothic", Meiryo, sans-serif;
+      line-height: 1.8;
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 2.5rem 1.5rem 4rem;
+      color: #1a1a2e;
+      background: #fafafa;
+    }
+    h1 { font-size: 1.6rem; border-bottom: 3px solid #ffd84d; padding-bottom: .5rem; }
+    h2 { font-size: 1.15rem; margin-top: 2.2rem; color: #14203f; }
+    .meta { color: #666; font-size: .9rem; margin-bottom: 2rem; }
+    a { color: #1a5fb4; }
+    ul { padding-left: 1.4rem; }
+    li { margin: .35rem 0; }
+    .note {
+      background: #fff7d6;
+      border-left: 4px solid #ffd84d;
+      padding: .9rem 1.1rem;
+      border-radius: 4px;
+      font-size: .95rem;
+    }
+    footer { margin-top: 3rem; font-size: .85rem; color: #888; }
+  </style>
+</head>
+<body>
+  <h1>プライバシーポリシー</h1>
+  <p class="meta">最終更新日：2026年6月6日</p>
+
+  <p>
+    本ポリシーは、株式ニュースを自動で要約・動画化し、各種プラットフォームへ配信する
+    個人運営の自動配信システム（以下「本システム」）における、情報の取り扱い方針を定めるものです。
+  </p>
+
+  <h2>1. 運営者</h2>
+  <ul>
+    <li>運営形態：個人による非商用／小規模な自動配信プロジェクト</li>
+    <li>連絡先：<a href="mailto:junya.ajt@gmail.com">junya.ajt@gmail.com</a></li>
+  </ul>
+
+  <h2>2. 本システムが取得・利用する情報</h2>
+  <p>本システムは、一般の視聴者から個人情報を直接収集することはありません。本システムが扱う情報は次のとおりです。</p>
+  <ul>
+    <li><strong>公開ニュース情報</strong>：Google ニュース等が公開で提供する RSS フィードから、株式関連ニュースの見出し・要約を取得します。</li>
+    <li><strong>運営者自身のアカウント情報</strong>：動画を投稿するため、運営者本人の YouTube / 各SNS アカウントに紐づく認証情報（OAuth 2.0 トークン）を利用します。</li>
+  </ul>
+
+  <h2>3. Google API サービスの利用について</h2>
+  <p>
+    本システムは、生成した動画を運営者自身の YouTube チャンネルへアップロードする目的で
+    <strong>YouTube Data API v3</strong> を利用します。
+  </p>
+  <ul>
+    <li>取得するアクセス権限は、動画のアップロード（<code>youtube.upload</code> スコープ）に限定します。</li>
+    <li>本システムによる Google ユーザーデータの利用は、
+      <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener">
+      Google API Services User Data Policy</a>（Limited Use の要件を含む）に準拠します。</li>
+    <li>取得した OAuth トークンは、運営者本人のチャンネルへの動画投稿のみに使用し、
+      他の目的への転用や第三者への提供は行いません。</li>
+  </ul>
+
+  <h2>4. 情報の保存と管理</h2>
+  <ul>
+    <li>OAuth 認証情報は、自動実行環境（GitHub Actions のシークレット等）に暗号化して保管します。</li>
+    <li>認証情報を第三者がアクセス可能な場所に平文で保存することはありません。</li>
+    <li>生成した動画・音声・画像等の中間ファイルは、配信処理の完了後に破棄または一時的に保管されます。</li>
+  </ul>
+
+  <h2>5. 第三者への提供</h2>
+  <p>
+    本システムは、取得・利用する情報を、法令に基づく場合を除き、第三者へ販売・譲渡・貸与しません。
+    動画の投稿先となる各プラットフォーム（YouTube 等）に対しては、当該プラットフォームの
+    利用規約およびプライバシーポリシーに従ってデータが送信されます。
+  </p>
+
+  <h2>6. 利用者の権利</h2>
+  <p>
+    運営者は、いつでも Google アカウントの
+    <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener">セキュリティ設定</a>
+    から本システムへのアクセス権を取り消すことができます。取り消し後、本システムは当該アカウントの
+    データへアクセスできなくなります。
+  </p>
+
+  <h2>7. 本ポリシーの変更</h2>
+  <p>
+    本ポリシーは、法令の変更やシステムの仕様変更に応じて改定されることがあります。
+    重要な変更がある場合は、本ページ上でお知らせします。
+  </p>
+
+  <h2>8. お問い合わせ</h2>
+  <p>
+    本ポリシーに関するお問い合わせは、上記の連絡先メールアドレスまでご連絡ください。
+  </p>
+
+  <p class="note">
+    本システムは個人が運営する小規模なプロジェクトであり、視聴者を識別・追跡する目的での
+    個人データの収集は一切行いません。
+  </p>
+
+  <footer>
+    © 2026 株ニュース自動配信プロジェクト
+  </footer>
+</body>
+</html>
